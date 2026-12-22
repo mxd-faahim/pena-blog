@@ -2,6 +2,8 @@
 
 A full-stack blog where students write down what they learn. *Pena* is the Tamil word for pen.
 
+**Live site: [pena-blog.vercel.app](https://pena-blog.vercel.app)**
+
 Built with the MERN stack: **M**ongoDB, **E**xpress, **R**eact and **N**ode.js.
 
 ## What it does
