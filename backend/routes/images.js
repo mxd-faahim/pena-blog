@@ -26,7 +26,7 @@ router.get("/:id", async (req, res) => {
   if (!image) throw httpError(404, "Picture not found");
   res.set({
     "Content-Type": image.type,
-    "Cache-Control": "public, max-age=31536000, immutable",
+    "Cache-Control": "private, max-age=31536000, immutable", // browsers may keep it, shared caches may not
     "X-Content-Type-Options": "nosniff",
   });
   res.send(image.data);
