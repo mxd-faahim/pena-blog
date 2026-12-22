@@ -1,0 +1,13 @@
+{
+  "name": "pena-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pena, a full-stack blog built with MongoDB, Express, React and Node.js",
+  "workspaces": ["frontend", "backend"],
+  "scripts": {
+    "server": "npm run dev --workspace backend",
+    "client": "npm run dev --workspace frontend",
+    "build": "npm run build --workspace frontend"
+  },
+  "engines": { "node": ">=20" }
+}
